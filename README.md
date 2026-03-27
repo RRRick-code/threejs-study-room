@@ -20,8 +20,8 @@ An interactive 3D room scene built with `three.js`, `gsap`, SCSS, and Vite. The 
 
 ## Learning Source
 
-- Tutorial: [Creative Web Development with Three.js and Blender](https://www.youtube.com/watch?v=X3pPAdQBKHo)
-- Reference repo: [andrewwoan/bellas-park](https://github.com/andrewwoan/bellas-park)
+- Tutorial: [Create a Cute Room Portfolio with Three.js and Blender](https://www.youtube.com/watch?v=AB6sulUMRGE&t=12539s)
+- Reference repo: [andrewwoan/sooahs-room-folio](https://github.com/andrewwoan/sooahs-room-folio)
 
 ## Run Locally
 

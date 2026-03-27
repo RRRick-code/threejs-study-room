@@ -2,7 +2,7 @@
 
 Try it in your browser 👉 **[Live Demo](https://rrrick-code.github.io/threejs-study-room/)**
 
-<!-- TODO: add screenshot or GIF here -->
+![Screen recording of the interactive 3D room](public/images/screenrecord.webp)
 
 An interactive 3D room scene built with `three.js`, `gsap`, SCSS, and Vite. The room was modeled and baked in Blender, exported as a Draco-compressed GLB, and brought to life in the browser with custom materials, animations, and interaction.
 

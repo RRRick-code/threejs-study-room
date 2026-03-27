@@ -11,7 +11,7 @@ An interactive 3D room scene built with `three.js`, `gsap`, SCSS, and Vite. The 
 - `PerspectiveCamera` with environment cube map and responsive resizing
 - `OrbitControls` with constrained polar angle, azimuth, zoom range, and pan limits to keep the camera focused on the room
 - Draco-compressed GLB loading via `GLTFLoader` and `DRACOLoader`, with named objects mapped to interaction logic
-- Blender naming conventions (e.g. `Click_Work`, `Hover`, `Fan`, `Glass`) driving scene structure on the JS side
+- Blender naming conventions driving scene structure on the JS side
 - `MeshPhysicalMaterial` with transmission, IOR, and specular for realistic glass — material choices made to match the design intent from Blender
 - Baked textures, photo textures, and a looping video texture mapped onto scene objects
 - Loading screen with progress-tracking `LoadingManager` and a GSAP-animated intro timeline

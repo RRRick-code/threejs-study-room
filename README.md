@@ -31,7 +31,3 @@ npm run dev
 ```
 
 Then open the URL shown in the terminal (default `http://localhost:5173`).
-
-## Deploy
-
-This project is configured for GitHub Pages project-site deployment under `/threejs-study-room/`.

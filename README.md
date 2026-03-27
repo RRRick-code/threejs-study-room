@@ -1,6 +1,6 @@
 # Room
 
-Try it in your browser 👉 **[Live Demo](https://placeholder.github.io/room/)**
+Try it in your browser 👉 **[Live Demo](https://rrrick-code.github.io/threejs-study-room/)**
 
 <!-- TODO: add screenshot or GIF here -->
 
@@ -31,3 +31,7 @@ npm run dev
 ```
 
 Then open the URL shown in the terminal (default `http://localhost:5173`).
+
+## Deploy
+
+This project is configured for GitHub Pages project-site deployment under `/threejs-study-room/`.

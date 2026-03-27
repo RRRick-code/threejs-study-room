@@ -5,6 +5,8 @@ import { OrbitControls } from './utils/OrbitControls.js';
 import './style.scss'
 import gsap from 'gsap';
 
+const asset = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+
 const canvas = document.querySelector('#experience-canvas')
 const sizes = { width: window.innerWidth, height: window.innerHeight };
 
@@ -171,7 +173,7 @@ const textureLoader = new THREE.TextureLoader(manager);
 
 // DRACO Loader
 const dracoloader = new DRACOLoader(manager);
-dracoloader.setDecoderPath( '/draco/' );
+dracoloader.setDecoderPath(asset('draco/'));
 
 // GLTF Loader
 const loader = new GLTFLoader(manager);
@@ -179,25 +181,25 @@ loader.setDRACOLoader( dracoloader );
 
 // Cube Texture Loader
 const environmentMap = new THREE.CubeTextureLoader(manager)
-    .setPath( '/textures/skybox/' )
+    .setPath(asset('textures/skybox/'))
     .load(['px.webp', 'nx.webp', 'py.webp', 'ny.webp', 'pz.webp', 'nz.webp']);
 
 // Texture mapping (model part name <-> texture path)
 const textureMapping = {
     First: {
-        day: "/textures/room/FirstSet.webp",
+        day: asset('textures/room/FirstSet.webp'),
         night: null
     },
     Second: {
-        day: "/textures/room/SecondSet.webp",
+        day: asset('textures/room/SecondSet.webp'),
         night: null
     },
     Third: {
-        day: "/textures/room/ThirdSet.webp",
+        day: asset('textures/room/ThirdSet.webp'),
         night: null
     },
     BG: {
-        day: "/textures/room/FourthSet.webp",
+        day: asset('textures/room/FourthSet.webp'),
         night: null
     }
 }
@@ -229,7 +231,7 @@ const glassMaterial = new THREE.MeshPhysicalMaterial({
 });
 
 const videoElement = document.createElement('video');
-videoElement.src = '/textures/video/Screen.mp4';
+videoElement.src = asset('textures/video/Screen.mp4');
 videoElement.loop = true;
 videoElement.muted = true;
 videoElement.play();
@@ -237,18 +239,18 @@ const videoTexture = new THREE.VideoTexture(videoElement);
 videoTexture.flipY = false;
 videoTexture.colorSpace = THREE.SRGBColorSpace;
 
-const photoTexture1 = textureLoader.load('/textures/photo/1.webp');
+const photoTexture1 = textureLoader.load(asset('textures/photo/1.webp'));
 photoTexture1.flipY = false;
 photoTexture1.colorSpace = THREE.SRGBColorSpace;
 const photoMaterial1 = new THREE.MeshBasicMaterial({ map: photoTexture1 });
 
-const photoTexture2 = textureLoader.load('/textures/photo/2.webp');
+const photoTexture2 = textureLoader.load(asset('textures/photo/2.webp'));
 photoTexture2.flipY = false;
 photoTexture2.colorSpace = THREE.SRGBColorSpace;
 const photoMaterial2 = new THREE.MeshBasicMaterial({ map: photoTexture2 });
 
 // Load model
-loader.load("/models/Room.glb", (glb) => {
+loader.load(asset('models/Room.glb'), (glb) => {
     glb.scene.traverse((child) => {
         if (child.isMesh) {
             if (child.name.includes("Click") || child.name.includes("Hover")) {
